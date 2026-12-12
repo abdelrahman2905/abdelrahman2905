@@ -3,7 +3,7 @@
 **Computer Science student @ Cairo University (FCAI) · Aspiring DevSecOps & Cloud Security Engineer**
 
 I build real software systems and I'm working toward a career in cloud security and DevSecOps (AWS & OCI).
-Arabic (native) · English (professional) · Deutsch (B2)
+Arabic (native) · English (professional) · Deutsch (B1)
 
 ---
 
